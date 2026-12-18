@@ -202,6 +202,7 @@ public:
 
 ---
 -->
+<!--
 # 🐍 Contribution Snake
 
 <p align="center">
@@ -211,7 +212,7 @@ public:
     <img alt="GitHub Snake Animation" src="https://raw.githubusercontent.com/neel1202/neel1202/output/github-snake.svg">
   </picture>
 </p>
-
+--->
 ---
 
 # 📈 GitHub Summary
